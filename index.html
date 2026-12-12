@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#ffdeef" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <title>Rosenglimt · Lunas modeby</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="game"></main>
+    <header>
+      <button id="map" class="pill brand" aria-label="Butiksoversigt">
+        <b>♥</b> Rosenglimt ▾
+      </button>
+      <div class="pill" id="life"></div>
+      <button id="music" aria-label="Musik">♫</button>
+      <button id="pause" aria-label="Pause og hjælp">Ⅱ</button>
+    </header>
+    <canvas id="radar" width="360" height="288" aria-label="Bykort"></canvas>
+    <div id="wallet">
+      <span class="pill" id="balance"></span
+      ><button id="hunt">☾ Heksene kommer!</button
+      ><button id="mission" hidden></button>
+    </div>
+    <div id="speed" class="pill" hidden></div>
+    <div id="progress" hidden>
+      Heksejagt · <span id="prize" aria-live="polite"></span>
+      <div><div id="bar"></div></div>
+    </div>
+    <div id="toast" hidden></div>
+    <div id="footer">
+      <button id="enter" hidden></button>
+      <div id="hint" class="pill"></div>
+    </div>
+    <div id="pad">
+      <div id="stick" role="group" aria-label="Træk for at gå eller styre">
+        <span id="knob">✦</span>
+      </div>
+      <div id="pedals">
+        <button data-pedal="s">Bak</button
+        ><button data-pedal="brake">Brems</button
+        ><button data-pedal="w">Gas</button>
+      </div>
+      <div id="lanes">
+        <button data-tap="a" aria-label="Venstre bane">←</button
+        ><button data-tap="d" aria-label="Højre bane">→</button>
+      </div>
+      <button id="hop" data-tap="w">Hop</button>
+    </div>
+    <section id="salon" hidden>
+      <small>✦ &nbsp; LUNAS STIL &nbsp; ✦</small>
+      <h1 id="shopname"></h1>
+      <div id="notice"></div>
+      <div id="funds"></div>
+      <div id="choices"></div>
+      <button class="primary" id="done">Gem & gå ud ♡</button
+      ><button id="undo">Fortryd</button><button id="parcel"></button>
+    </section>
+    <div id="veil" hidden>
+      <section>
+        <div id="icon">♥</div>
+        <h1 id="title"></h1>
+        <p id="message"></p>
+        <div id="places" hidden></div>
+        <button class="primary" id="go"></button
+        ><button id="extra" hidden>Tilbage til byen</button>
+      </section>
+    </div>
+    <script src="three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
