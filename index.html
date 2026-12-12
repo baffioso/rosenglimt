@@ -30,11 +30,54 @@
     <div id="wallet">
       <span class="pill" id="balance"></span
       ><button id="hunt">☾ Heksene kommer!</button
+      ><button id="danceDoor">♫ Dans på slottet</button
       ><button id="mission" hidden></button>
     </div>
     <div id="homebar" hidden>
       <button id="outside">← Ud i byen</button><span id="room"></span
       ><button id="closet">Klædeskab</button>
+    </div>
+    <div id="palacePanel" hidden>
+      <nav id="wings">
+        <button id="palaceExit">← Byen</button
+        ><button data-room="ball">♫ Balsal</button
+        ><button data-room="throne">♛ Tronsal</button
+        ><button data-room="garden">✿ Have</button>
+      </nav>
+      <div id="songs">
+        <strong>Vælg en dans</strong>
+        <div id="tracks"></div>
+        <div class="guide">
+          Brug piletasterne eller tryk på ringene, når pilene mødes. Hold ved
+          lange spor.<br />Ram mindst 40 % af trinene for at vinde 5–25 mønter.
+        </div>
+        <div id="tempoSetup">
+          <button
+            id="timing"
+            title="Justér hvis musikken kommer senere end pilene"
+          >
+            Lydforsinkelse</button
+          ><button id="earlier" aria-label="Mindre forsinkelse">−</button
+          ><output id="offset"></output
+          ><button id="later" aria-label="Mere forsinkelse">+</button>
+        </div>
+      </div>
+      <div id="dresses" hidden></div>
+      <div id="gardenClue" hidden></div>
+    </div>
+    <div id="danceHud" hidden>
+      <div id="scoreCard">
+        <strong id="trackName"></strong><b id="danceScore"></b
+        ><span id="streak"></span>
+        <div id="meter"><div id="musicProgress"></div></div>
+      </div>
+      <div id="countdown"></div>
+      <div id="judge"></div>
+      <div id="laneNotes"></div>
+      <button class="dancePad lane0" aria-label="Venstre"></button
+      ><button class="dancePad lane1" aria-label="Ned"></button
+      ><button class="dancePad lane2" aria-label="Op"></button
+      ><button class="dancePad lane3" aria-label="Højre"></button>
     </div>
     <div id="speed" class="pill" hidden></div>
     <div id="progress" hidden>
