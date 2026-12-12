@@ -31,6 +31,7 @@
       <span class="pill" id="balance"></span
       ><button id="hunt">☾ Heksene kommer!</button
       ><button id="danceDoor">♫ Dans på slottet</button
+      ><button id="castleDoor">♛ Udforsk slottet</button
       ><button id="mission" hidden></button>
     </div>
     <div id="homebar" hidden>
@@ -40,10 +41,13 @@
     <div id="palacePanel" hidden>
       <nav id="wings">
         <button id="palaceExit">← Byen</button
-        ><button data-room="ball">♫ Balsal</button
-        ><button data-room="throne">♛ Tronsal</button
-        ><button data-room="garden">✿ Have</button>
+        ><button id="hallBack">♛ Slotsfoyer</button
+        ><button id="wander">Gå rundt</button>
       </nav>
+      <button id="visitSpot"></button>
+      <button id="sweetStart">Spil Makronmagi</button>
+      <canvas id="sugarGame" hidden></canvas>
+      <div id="sugarHud" hidden></div>
       <div id="songs">
         <strong>Vælg en dans</strong>
         <div id="tracks"></div>
