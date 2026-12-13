@@ -191,8 +191,79 @@
         <div id="places" hidden></div>
         <button class="primary" id="go"></button
         ><button id="extra" hidden>Tilbage til byen</button>
+        <div id="installOption" hidden>
+          <button id="installOpen" hidden>Installér Rosenby</button>
+        </div>
       </section>
     </div>
+    <dialog id="installGuide" aria-labelledby="installTitle">
+      <button id="installClose" aria-label="Luk vejledning" autofocus>×</button>
+      <img src="icon-192.png?v=3" width="72" height="72" alt="" />
+      <h2 id="installTitle">Få Rosenby på hjemmeskærmen</h2>
+      <p>Åbn spillet med ét tryk – også uden internet.</p>
+      <div id="installSafari" hidden>
+        <p>Åbn først Rosenby i Safari.</p>
+        <button id="copyGame">Kopiér link</button>
+        <input id="gameAddress" aria-label="Link til Rosenby" readonly hidden />
+      </div>
+      <ol>
+        <li>
+          <div>
+            Tryk på <strong>Del</strong>
+            <svg
+              class="appleShare"
+              viewBox="0 0 32 36"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M10 14H6q-3 0-3 3v13q0 3 3 3h20q3 0 3-3V17q0-3-3-3h-4" />
+              <path d="M16 23V3M9 10l7-7 7 7" />
+            </svg>
+            i Safari.<small id="shareHint"></small>
+          </div>
+        </li>
+        <li>
+          <div>
+            Vælg <strong>Føj til hjemmeskærm</strong>
+            <svg
+              class="appleAdd"
+              viewBox="0 0 26 26"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="2" y="2" width="22" height="22" rx="5" />
+              <path d="M7 13h12M13 7v12" /></svg
+            ><small>Ikke på listen? Tryk på <b>Vis mere</b>.</small>
+          </div>
+        </li>
+        <li>
+          <div>
+            Slå <strong>Åbn som webapp</strong> til, hvis du ser valget. Tryk på
+            <strong>Tilføj</strong>.
+          </div>
+        </li>
+      </ol>
+      <details id="installHelp">
+        <summary>Kan du ikke finde det?</summary>
+        <p>
+          Rul ned i menuen Del. Se også under <b>Rediger handlinger</b>. Åbn
+          derefter spillet fra rosen på hjemmeskærmen.
+        </p>
+        <a id="appleHelp" target="_blank" rel="noopener noreferrer"
+          >Se Apples vejledning ↗</a
+        >
+      </details>
+      <div id="installActions">
+        <button id="installLater">Måske senere</button>
+        <button id="installNever">Vis ikke igen</button>
+      </div>
+    </dialog>
     <script src="three.min.js"></script>
     <script src="app.js"></script>
 </body>
