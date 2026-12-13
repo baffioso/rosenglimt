@@ -1,7 +1,7 @@
 "use strict";
 // Cache only this game's shell. Other Pages projects can share the origin.
 const prefix = 'rosenglimt-shell:' + self.registration.scope + ':';
-const version = '2026-12-12-20';
+const version = '2026-12-12-21';
 const name = prefix + version;
 const url = path => new URL(path, self.registration.scope).href;
 self.addEventListener('install', event => {
