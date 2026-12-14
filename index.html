@@ -46,6 +46,7 @@
           />
         </svg>
       </button>
+      <button id="raceButton" hidden>🏁 Racerløb</button>
       <div class="pill" id="life"></div>
       <button id="music" aria-label="Musik">♫</button>
       <button id="pause" aria-label="Pause og hjælp">Ⅱ</button>
@@ -191,6 +192,10 @@
       ><button class="dancePad lane3" aria-label="Højre"></button>
     </div>
     <div id="speed" class="pill" hidden></div>
+    <div id="raceHud" hidden>
+      <b id="raceClock"></b><span id="raceTurn"></span
+      ><progress id="raceProgress" max="1" value="0"></progress>
+    </div>
     <div id="progress" hidden>
       Heksejagt · <span id="prize" aria-live="polite"></span>
       <div><div id="bar"></div></div>
@@ -241,6 +246,7 @@
         <h1 id="title"></h1>
         <p id="message"></p>
         <div id="places" hidden></div>
+        <div id="raceTimes" hidden></div>
         <button class="primary" id="go"></button
         ><button id="extra" hidden>Tilbage til byen</button>
         <div id="installOption" hidden>
