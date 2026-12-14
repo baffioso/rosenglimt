@@ -51,7 +51,32 @@
       <button id="music" aria-label="Musik">♫</button>
       <button id="pause" aria-label="Pause og hjælp">Ⅱ</button>
     </header>
-    <canvas id="radar" width="360" height="360" aria-label="Bykort"></canvas>
+    <canvas
+      id="radar"
+      width="360"
+      height="360"
+      aria-label="Åbn bykort"
+      role="button"
+      tabindex="0"
+    ></canvas>
+    <dialog id="atlas" aria-labelledby="atlasTitle">
+      <div id="atlasBar">
+        <strong id="atlasTitle">Rosenby</strong><span>➤ Du er her</span
+        ><button id="atlasMinus" aria-label="Zoom ud">−</button
+        ><button id="atlasPlus" aria-label="Zoom ind">+</button
+        ><button id="atlasClose" aria-label="Luk bykort" autofocus>×</button>
+      </div>
+      <div id="atlasMap">
+        <canvas width="900" height="830" aria-hidden="true"></canvas>
+        <div id="atlasPins"></div>
+      </div>
+      <div id="atlasInfo">
+        <div aria-live="polite">
+          <strong id="atlasName"></strong><small id="atlasDetail"></small>
+        </div>
+        <button id="atlasGo" class="primary" hidden>Gå hertil</button>
+      </div>
+    </dialog>
     <div id="wallet">
       <span class="pill" id="balance"></span
       ><button id="mission" hidden></button>
