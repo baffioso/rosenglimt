@@ -2,7 +2,7 @@
 // Cache only this game's shell. Other Pages projects can share the origin.
 importScripts('./destinations.js');
 const prefix = 'rosenglimt-shell:' + self.registration.scope + ':';
-const version = '2026-12-14-59';
+const version = '2026-12-14-60';
 const name = prefix + version;
 const url = path => new URL(path, self.registration.scope).href;
 self.addEventListener('install', event => {

@@ -23,6 +23,6 @@ const flightBoard = [
     gate: "A2",
     arrival: "chalet",
     zones: ["chalet", "slopes"],
-    scripts: ["ski.js", "snefjeld.js"],
+    scripts: ["ski.js", "alpine.js", "mountain.js", "carve.js", "snefjeld.js"],
   },
 ];
