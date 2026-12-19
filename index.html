@@ -116,6 +116,22 @@
       <button id="suitUp" class="primary"></button>
       <button id="gateCancel">Bliv i byen</button>
     </dialog>
+    <div id="tripUI" hidden>
+      <div id="tripActions">
+        <button id="tripBack"></button
+        ><button id="sailStart" hidden>🏁 Ø-ræs</button>
+      </div>
+      <div id="tripInfo"></div>
+      <button id="tripUse" class="primary" hidden></button>
+      <button id="sailBoost" hidden></button>
+      <div id="sailHud" hidden>
+        <div id="sailStats"></div>
+        <progress id="sailLap" value="0" max="1"></progress>
+        <div id="sailTip"></div>
+      </div>
+      <canvas id="sailMap" width="224" height="224" hidden></canvas>
+      <div id="tripFood" hidden></div>
+    </div>
     <div id="poolUI" hidden>
       <button id="poolExit">← Byen</button>
       <div id="poolStatus"></div>
